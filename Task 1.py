@@ -4,7 +4,7 @@ from sklearn.ensemble import RandomForestClassifier
 from sklearn.preprocessing import LabelEncoder
 from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_score, roc_auc_score, confusion_matrix
 
-df = pd.read_csv('/Users/dxnny/Downloads/D603/Task 1/medical_clean.csv')
+df = pd.read_csv('medical_clean.csv')
 pd.set_option('display.max_columns', None)
 print(df.head())
 
